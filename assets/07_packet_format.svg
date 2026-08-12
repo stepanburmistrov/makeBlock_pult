@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="500" viewBox="0 0 1400 500" role="img" aria-labelledby="title desc">
+  <title id="title">Формат пакета MBBTCTR01</title>
+  <desc id="desc">Десять байтов: заголовок FF 55, четыре оси, три набора флагов и контрольная сумма</desc>
+  <rect width="1400" height="500" rx="28" fill="#f8fafc"/>
+  <text x="700" y="55" text-anchor="middle" fill="#0f172a" font-family="DejaVu Sans, sans-serif" font-size="36" font-weight="700">ПАКЕТ MBBTCTR01 — 10 БАЙТ</text>
+  <g font-family="DejaVu Sans, sans-serif">
+    <g transform="translate(50 115)">
+      <rect width="130" height="170" rx="16" fill="#0f172a"/>
+      <text x="65" y="38" text-anchor="middle" fill="#94a3b8" font-size="18">BYTE 0</text>
+      <text x="65" y="100" text-anchor="middle" fill="#ffffff" font-size="36" font-weight="700">FF</text>
+      <text x="65" y="143" text-anchor="middle" fill="#cbd5e1" font-size="18">HEADER</text>
+    </g>
+    <g transform="translate(180 115)">
+      <rect width="130" height="170" rx="16" fill="#0f172a"/>
+      <text x="65" y="38" text-anchor="middle" fill="#94a3b8" font-size="18">BYTE 1</text>
+      <text x="65" y="100" text-anchor="middle" fill="#ffffff" font-size="36" font-weight="700">55</text>
+      <text x="65" y="143" text-anchor="middle" fill="#cbd5e1" font-size="18">HEADER</text>
+    </g>
+    <g transform="translate(310 115)">
+      <rect width="130" height="170" fill="#0f766e"/>
+      <text x="65" y="38" text-anchor="middle" fill="#ccfbf1" font-size="18">BYTE 2</text>
+      <text x="65" y="100" text-anchor="middle" fill="#ffffff" font-size="36" font-weight="700">LX</text>
+      <text x="65" y="143" text-anchor="middle" fill="#ccfbf1" font-size="18">0...255</text>
+    </g>
+    <g transform="translate(440 115)">
+      <rect width="130" height="170" fill="#7c3aed"/>
+      <text x="65" y="38" text-anchor="middle" fill="#ede9fe" font-size="18">BYTE 3</text>
+      <text x="65" y="100" text-anchor="middle" fill="#ffffff" font-size="32" font-weight="700">B1</text>
+      <text x="65" y="143" text-anchor="middle" fill="#ede9fe" font-size="16">R/L flags</text>
+    </g>
+    <g transform="translate(570 115)">
+      <rect width="130" height="170" fill="#0f766e"/>
+      <text x="65" y="38" text-anchor="middle" fill="#ccfbf1" font-size="18">BYTE 4</text>
+      <text x="65" y="100" text-anchor="middle" fill="#ffffff" font-size="36" font-weight="700">LY</text>
+      <text x="65" y="143" text-anchor="middle" fill="#ccfbf1" font-size="18">0...255</text>
+    </g>
+    <g transform="translate(700 115)">
+      <rect width="130" height="170" fill="#7c3aed"/>
+      <text x="65" y="38" text-anchor="middle" fill="#ede9fe" font-size="18">BYTE 5</text>
+      <text x="65" y="100" text-anchor="middle" fill="#ffffff" font-size="32" font-weight="700">B2</text>
+      <text x="65" y="143" text-anchor="middle" fill="#ede9fe" font-size="16">1–4, +</text>
+    </g>
+    <g transform="translate(830 115)">
+      <rect width="130" height="170" fill="#2563eb"/>
+      <text x="65" y="38" text-anchor="middle" fill="#dbeafe" font-size="18">BYTE 6</text>
+      <text x="65" y="100" text-anchor="middle" fill="#ffffff" font-size="36" font-weight="700">RX</text>
+      <text x="65" y="143" text-anchor="middle" fill="#dbeafe" font-size="18">0...255</text>
+    </g>
+    <g transform="translate(960 115)">
+      <rect width="130" height="170" fill="#7c3aed"/>
+      <text x="65" y="38" text-anchor="middle" fill="#ede9fe" font-size="18">BYTE 7</text>
+      <text x="65" y="100" text-anchor="middle" fill="#ffffff" font-size="32" font-weight="700">B3</text>
+      <text x="65" y="143" text-anchor="middle" fill="#ede9fe" font-size="16">D-pad</text>
+    </g>
+    <g transform="translate(1090 115)">
+      <rect width="130" height="170" fill="#2563eb"/>
+      <text x="65" y="38" text-anchor="middle" fill="#dbeafe" font-size="18">BYTE 8</text>
+      <text x="65" y="100" text-anchor="middle" fill="#ffffff" font-size="36" font-weight="700">RY</text>
+      <text x="65" y="143" text-anchor="middle" fill="#dbeafe" font-size="18">0...255</text>
+    </g>
+    <g transform="translate(1220 115)">
+      <rect width="130" height="170" rx="16" fill="#b45309"/>
+      <text x="65" y="38" text-anchor="middle" fill="#fef3c7" font-size="18">BYTE 9</text>
+      <text x="65" y="100" text-anchor="middle" fill="#ffffff" font-size="32" font-weight="700">CS</text>
+      <text x="65" y="143" text-anchor="middle" fill="#fef3c7" font-size="16">SUM 2...8</text>
+    </g>
+  </g>
+  <g font-family="DejaVu Sans, sans-serif" font-size="20">
+    <rect x="245" y="335" width="260" height="48" rx="14" fill="#0f766e"/><text x="375" y="367" text-anchor="middle" fill="white">ЛЕВЫЙ СТИК</text>
+    <rect x="895" y="335" width="260" height="48" rx="14" fill="#2563eb"/><text x="1025" y="367" text-anchor="middle" fill="white">ПРАВЫЙ СТИК</text>
+    <rect x="570" y="405" width="260" height="48" rx="14" fill="#7c3aed"/><text x="700" y="437" text-anchor="middle" fill="white">БИТОВЫЕ ФЛАГИ</text>
+  </g>
+  <text x="700" y="485" text-anchor="middle" fill="#475569" font-family="DejaVu Sans, sans-serif" font-size="19">CS = (BYTE 2 + BYTE 3 + ... + BYTE 8) mod 256</text>
+</svg>

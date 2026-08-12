@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="620" viewBox="0 0 1200 620" role="img" aria-labelledby="title desc">
+  <title id="title">Заглушка скриншота монитора порта</title>
+  <desc id="desc">Макет вывода ESP32 при работе с пультом Makeblock</desc>
+  <rect width="1200" height="620" rx="30" fill="#dbeafe"/>
+  <rect x="50" y="55" width="1100" height="510" rx="18" fill="#ffffff" stroke="#64748b" stroke-width="4"/>
+  <rect x="50" y="55" width="1100" height="68" rx="18" fill="#1e3a8a"/>
+  <circle cx="92" cy="89" r="11" fill="#ef4444"/><circle cx="126" cy="89" r="11" fill="#f59e0b"/><circle cx="160" cy="89" r="11" fill="#22c55e"/>
+  <text x="600" y="99" text-anchor="middle" fill="#ffffff" font-family="DejaVu Sans, sans-serif" font-size="25" font-weight="700">Монитор порта — 115200 бод</text>
+  <g fill="#0f172a" font-family="DejaVu Sans Mono, monospace" font-size="22">
+    <text x="82" y="175">ESP32 + Makeblock MBBTCTR01</text>
+    <text x="82" y="215">Starting Makeblock-compatible BLE module...</text>
+    <text x="82" y="255">Ready. Hold the Bluetooth button on the controller to pair.</text>
+    <text x="82" y="315" fill="#0284c7">BLE: controller connected</text>
+    <text x="82" y="375">LX=   0  LY=   0  RX=  82  RY= 214</text>
+    <text x="82" y="415">MOTOR L= 214  R= 162  | BTN: 1,R1</text>
+    <text x="82" y="475" fill="#dc2626">BLE: controller disconnected -&gt; FAILSAFE STOP</text>
+  </g>
+  <text x="600" y="602" text-anchor="middle" fill="#475569" font-family="DejaVu Sans, sans-serif" font-size="21">Позже заменить реальным скриншотом assets/serial_monitor.png</text>
+</svg>
