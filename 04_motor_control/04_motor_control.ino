@@ -437,8 +437,8 @@ static void printControllerState(const ControllerState &pad) {
   Serial.println();
 }
 
-// This is the integration point for your robot, manipulator or other project.
-// All values are already decoded here. Do not drive motors when pad.online=false.
+// Точка применения декодированного состояния пульта.
+// При pad.online=false двигатели обязательно останавливаются.
 static void useController(const ControllerState &pad) {
   if (!pad.online) {
     motorStop();

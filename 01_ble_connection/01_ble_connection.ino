@@ -51,8 +51,8 @@ static void startMakeblockBle() {
   );
   newTx->addDescriptor(new BLE2902());
 
-  // Характеристика пока существует только для совместимости с пультом.
-  // Обработчик входящих данных появится на следующем этапе.
+  // На этапе 1 характеристика нужна для совместимости с пультом.
+  // Входящие данные намеренно не обрабатываются.
   newService->createCharacteristic(
     CHAR_NEW_RX,
     BLECharacteristic::PROPERTY_WRITE | BLECharacteristic::PROPERTY_WRITE_NR

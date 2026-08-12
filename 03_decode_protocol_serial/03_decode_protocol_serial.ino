@@ -265,12 +265,11 @@ static void startMakeblockBle() {
   advertising->start();
 }
 
-static void printFrame(const uint8_t frame[10]) {
-  Serial.print("RAW: ");
+static void printFrameInline(const uint8_t frame[10]) {
   for (size_t i = 0; i < 10; ++i) {
     if (frame[i] < 0x10) Serial.print('0');
     Serial.print(frame[i], HEX);
-    Serial.print(i == 9 ? '\n' : ' ');
+    if (i < 9) Serial.print(' ');
   }
 }
 
@@ -279,11 +278,12 @@ static void printDecodedState(
   const uint8_t frame[10],
   uint32_t packetNumber
 ) {
-  Serial.printf("\nFRAME #%lu OK\n", static_cast<unsigned long>(packetNumber));
-  printFrame(frame);
-  Serial.printf("LX=%4d  LY=%4d  RX=%4d  RY=%4d\n", pad.lx, pad.ly, pad.rx, pad.ry);
+  // Один пакет — одна строка. Такой формат удобно читать в Serial Monitor,
+  // копировать в таблицу и разбирать внешней программой.
+  Serial.printf("#%lu | RAW=", static_cast<unsigned long>(packetNumber));
+  printFrameInline(frame);
+  Serial.printf(" | LX=%d LY=%d RX=%d RY=%d | BTN=", pad.lx, pad.ly, pad.rx, pad.ry);
 
-  Serial.print("BUTTONS: ");
   bool anyButton = false;
   for (const ButtonLabel &item : BUTTON_LABELS) {
     if (pad.pressed(item.button)) {

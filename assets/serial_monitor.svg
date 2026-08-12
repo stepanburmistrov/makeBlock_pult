@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="590" viewBox="0 0 1200 590" role="img" aria-labelledby="title desc">
+  <title id="title">Вывод состояния пульта и моторов</title>
+  <desc id="desc">Пример сообщений ESP32 в мониторе порта Arduino IDE</desc>
+  <rect width="1200" height="590" rx="30" fill="#dbeafe"/>
+  <rect x="50" y="45" width="1100" height="500" rx="18" fill="#ffffff" stroke="#64748b" stroke-width="4"/>
+  <rect x="50" y="45" width="1100" height="68" rx="18" fill="#1e3a8a"/>
+  <circle cx="92" cy="79" r="11" fill="#ef4444"/>
+  <circle cx="126" cy="79" r="11" fill="#f59e0b"/>
+  <circle cx="160" cy="79" r="11" fill="#22c55e"/>
+  <text x="600" y="89" text-anchor="middle" fill="#ffffff" font-family="DejaVu Sans, sans-serif" font-size="25" font-weight="700">МОНИТОР ПОРТА — 115200 БОД</text>
+  <g fill="#0f172a" font-family="DejaVu Sans Mono, monospace" font-size="21">
+    <text x="82" y="165">STEP 4: decoded controller + motor control</text>
+    <text x="82" y="207">ESP32 + Makeblock MBBTCTR01</text>
+    <text x="82" y="249">Ready. Hold the Bluetooth button on the controller to pair.</text>
+    <text x="82" y="309" fill="#0284c7">BLE: controller connected</text>
+    <text x="82" y="369">LX=   0  LY=   0  RX=  82  RY= 214 | MOTOR L= 214 R= 162 | BTN: 1,R1</text>
+    <text x="82" y="429">LX=   0  LY=   0  RX=   0  RY=   0 | MOTOR L=   0 R=   0 | BTN: -</text>
+    <text x="82" y="489" fill="#dc2626">BLE: controller disconnected -&gt; FAILSAFE STOP</text>
+  </g>
+</svg>
