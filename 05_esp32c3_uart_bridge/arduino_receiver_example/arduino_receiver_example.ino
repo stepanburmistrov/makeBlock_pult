@@ -1,7 +1,7 @@
 #include <Arduino.h>
 #include <ServoTimer2.h>
 
-// Arduino Nano: приём MB1 от ESP32-C3
+// Arduino Nano: приём MB1 от ESP32-C3 и управление RobotX.
 // ESP32-C3 GPIO4 TX -> Arduino Nano D0/RX. Общая земля обязательна.
 // На время загрузки скетча провод от ESP32-C3 к D0/RX нужно отключать.
 
@@ -9,11 +9,11 @@ static const uint32_t CONTROLLER_BAUD_RATE = 57600;
 static const uint32_t CONTROLLER_TIMEOUT_MS = 500;
 static const bool DEBUG_SERIAL = true;
 
-
-static const uint8_t LEFT_DIR_PIN = 8;
-static const uint8_t LEFT_PWM_PIN = 9;
-static const uint8_t RIGHT_DIR_PIN = 5;
-static const uint8_t RIGHT_PWM_PIN = 6;
+// Проверенная распиновка моторов RobotX.
+static const uint8_t LEFT_DIR_PIN = 5;
+static const uint8_t LEFT_PWM_PIN = 6;
+static const uint8_t RIGHT_DIR_PIN = 8;
+static const uint8_t RIGHT_PWM_PIN = 9;
 
 // Правый стик: RY — скорость, RX — поворот.
 // Моторы этого робота начинают надёжно вращаться от ШИМ 100.
@@ -24,6 +24,7 @@ static const uint8_t MIN_MOTOR_PWM = 100;
 // При движении поворот выполняется по дуге, без реверса внутреннего колеса.
 static const float TURN_SENSITIVITY = 0.75f;
 
+// Сервоприводы из исходной рабочей прошивки RobotX.
 static const uint8_t LEFT_SERVO_PIN = A4;
 static const uint8_t RIGHT_SERVO_PIN = 7;
 static const int16_t SERVO_MIN_ANGLE = 0;
